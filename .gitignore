@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+
+# Supplied challenge materials: public redistribution permission not established.
+*.pdf
+README_TEMPLATE.md
+ANALYSIS_AND_PLAN.md
+VALIDATION.md
+
+# Local/private data and tool configuration.
+local_data/
+private/
+tmp/
+temp/
+*.tmp
+*.bak
+*.pem
+*.key
+*.p12
+*.pfx
+.env*
+.streamlit/secrets.*
+.vscode/
+.idea/
+.coverage
+htmlcov/
