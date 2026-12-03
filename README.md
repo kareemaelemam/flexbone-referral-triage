@@ -43,9 +43,9 @@ Run the tests:
 
 ## Demo video
 
-**Not yet recorded.** Add a publicly viewable 90-second to 2-minute video link here before final submission. Use independently authored fictional demonstration cases, or obtain permission before showing supplied packet contents in a public recording.
+[Watch the demo video](https://drive.google.com/file/d/1B-DSQDeO39jE-o9Bp7U-7GaDVbhKjhE5/view?usp=sharing).
 
-Suggested recording: show a routine neurology referral and its contrast safety issue; show an emergency override from a later telephone note; show a patient with two destinations and an excluded foreign-patient page; upload an unfamiliar synthetic packet; finish by explaining that PDF extraction and evidence-backed rules run locally and need clinician confirmation. The recording does not replace the required live demo.
+Video access is restricted to authorized reviewers. The recording does not replace the required live demo.
 
 ## How it works
 
